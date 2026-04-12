@@ -157,6 +157,35 @@ configurations:
         index: 2
     id: 7d78a68f-5825-4726-9827-ddaac5a325b2
   - identifier:
+      - HPB-501
+    name: Honey Play Box Noah
+    features:
+      - id: 6c0b2f97-df98-4469-807a-ae55aa46b420
+        output:
+          vibrate:
+            value:
+              - 0
+              - 100
+        index: 0
+      - id: 617a7f86-3d2d-45cb-ac63-6bb221ab3758
+        output:
+          oscillate:
+            value:
+              - 0
+              - 100
+        index: 1
+      - description: Battery Level
+        id: c963e21c-e25f-4580-9b54-15e7a2e1ba66
+        input:
+          battery:
+            value:
+              - - 0
+                - 100
+            command:
+              - Read
+        index: 2
+    id: 7d78a68f-5825-4726-9827-ddaac5a325b2
+  - identifier:
       - HPB-437
     name: Honey Play Box Fortexa
     features:
@@ -372,6 +401,7 @@ communication:
         - HPB-0520
         - HONEY-835
         - HPB-399
+        - HPB-501
         - HPB-398
         - HPB-437
         - HPB-296
